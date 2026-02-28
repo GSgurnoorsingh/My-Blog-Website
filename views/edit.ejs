@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <title>Edit Post</title>
+</head>
+
+<body>
+
+  <%- include("partials/header") %>
+
+  <div class="edit-wrapper">
+    <div class="edit-container">
+
+      <h1 class="edit-title">Edit Your Post</h1>
+
+      <form action="/posts/<%= post.id %>/edit" method="POST" class="edit-form">
+
+        <label>Title</label>
+        <input type="text" name="title" value="<%= post.title %>" required />
+
+        <label>Content</label>
+        <textarea name="content" rows="10" required><%= post.content %></textarea>
+
+        <button type="submit" class="edit-btn">Update Post</button>
+
+      </form>
+
+    </div>
+  </div>
+
+  <%- include("partials/footer") %>
+
+</body>
+</html>

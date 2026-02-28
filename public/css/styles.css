@@ -1,0 +1,669 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f6f7f9;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px 15px 60px;
+  background-color: #fffdd0;
+  border-bottom: 1px solid #e3ded3;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #5a5f66;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  color: #374151;
+}
+
+.btn-new-post {
+  padding: 6px 14px;
+  background-color: #7c9a6d;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.2s ease;
+}
+
+.btn-new-post:hover {
+  background-color: #6b885e;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-wrapper {
+  background-image: url("/images/cream_flower_background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding-bottom: 80px;
+  background-color: #f7f3eb;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  color: #5a5f66;
+  margin-bottom: 20px;
+  font-size: 70px;
+}
+
+.hero p {
+  color: #7a7f85;
+  margin-top: 30px;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+}
+
+.my_button {
+  padding: 14px 30px;
+  background-color: #7c9a6d;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 1.5rem;
+  transition: 0.2s ease;
+  margin-top: 20px;
+}
+
+/* ================= COMPOSE HERO ================= */
+
+.compose-hero h1 {
+  font-size: 48px;
+}
+
+.compose-hero p {
+  font-size: 16px;
+}
+
+/* ================= FORM SECTION ================= */
+
+.form-section {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.post-card {
+  background: white;
+  width: 100%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.post-card label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5a5f66;
+  font-family: "Playfair Display", serif;
+}
+
+.post-card input,
+.post-card textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.post-card input:focus,
+.post-card textarea:focus {
+  border-color: #7c9a6d;
+}
+
+.publish-btn {
+  align-self: center;
+  padding: 12px 35px;
+  background-color: #7c9a6d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.publish-btn:hover {
+  background-color: #6b885e;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background-color: #f1f1f1;
+  margin-top: 80px;
+  padding: 25px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p {
+  color: #7a7f85;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #7a7f85;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #5a5f66;
+}
+
+/* ================= SINGLE POST ================= */
+
+.post-container {
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+.single-post {
+  background: #ffffff;
+  padding: 60px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.post-title {
+  font-family: "Playfair Display", serif;
+  font-size: 48px;
+  font-weight: 600;
+  color: #5a5f66;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.post-content {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #4b5563;
+  white-space: pre-line;
+}
+
+/* ================= RECENT POSTS ================= */
+
+.recent-posts {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #5a5f66;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.post-card-preview {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  transition: 0.2s ease;
+}
+
+.post-card-preview:hover {
+  transform: translateY(-4px);
+}
+
+.post-card-preview h3 a {
+  text-decoration: none;
+  color: #374151;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+}
+
+.post-card-preview h3 a:hover {
+  color: #7c9a6d;
+}
+
+.post-card-preview p {
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  text-decoration: none;
+  color: #7c9a6d;
+  font-weight: 500;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* ================= EDIT PAGE ================= */
+
+.edit-wrapper {
+  min-height: 100vh;
+  background-color: #f7f3eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.edit-container {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.edit-title {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #5a5f66;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-form label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #555;
+}
+
+.edit-form input,
+.edit-form textarea {
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus {
+  outline: none;
+  border-color: #7c9a6d;
+}
+
+.edit-btn {
+  display: inline-block;
+  padding: 14px 35px;
+  background-color: #7c9a6d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+.edit-btn:hover {
+  background-color: #6b885e;
+}
+
+.post-wrapper{
+  max-width:900px;
+  margin:80px auto;
+  padding:20px;
+}
+
+.section-title{
+  align-items:center;
+  margin-bottom:40px;
+  font-family:"Playfair Display",serif;
+}
+
+/* =========================
+   ALL POSTS SECTION
+========================= */
+
+.posts-wrapper {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 posts per row */
+  gap: 30px;
+}
+
+.section-title {
+  grid-column: 1 / -1; /* spans full row */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Individual Post Card */
+.post-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  transition: 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.post-card h2 {
+  margin-bottom: 15px;
+  font-family: "Playfair Display", serif;
+  color: #374151;
+}
+
+/* Preview text */
+.post-card p {
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.post-actions {
+  margin-top:15px;
+  display: flex;
+  gap: 10px;
+}
+
+.read-btn,
+.post-actions .edit-btn{
+  padding:6px 14px;
+  font-size:15px;
+  border-radius:5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s ease;
+  display:inline-block;
+}
+
+.read-btn {
+  background-color: #4A7C59;
+  color: white;
+}
+
+.read-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .posts-wrapper {
+    grid-template-columns: 1fr; /* 1 post per row on mobile */
+  }
+}
+
+.info-section{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:40px;
+  max-width:1100px;
+  margin:100px auto;
+  padding:0 20px;
+}
+
+.info-card{
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.06);
+  text-align:center;
+}
+
+.info-title{
+  font-family:"Playfair Display", serif;
+  font-size:36px;
+  margin-bottom:20px;
+  color:#5A5F66;
+}
+
+.info-text{
+  font-family:"Inter", sans-serif;
+  color:#6B7280;
+  line-height:1.7;
+  margin-top:20px;
+}
+
+.contact-details{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  font-family:"Inter", sans-serif;
+  font-size:16px;
+  color:#6B7280;
+}
+
+.contact-details a{
+  color:#7C9A6D;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.contact-details a:hover{
+  text-decoration:underline;
+}
+
+/* =========================================
+   RESPONSIVENESS
+========================================= */
+
+/* -------- Tablets (1024px and below) -------- */
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .single-post {
+    padding: 40px;
+  }
+
+  .post-title {
+    font-size: 36px;
+  }
+
+  .post-card {
+    padding: 20px;
+  }
+
+}
+
+
+/* -------- Mobile Devices (768px and below) -------- */
+@media (max-width: 768px) {
+
+  .logo{
+    display:none;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Hero */
+  .hero {
+    padding-top: 60px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .my_button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  /* Container */
+  .container {
+    padding: 15px;
+  }
+
+  /* All Posts Grid */
+  .posts-grid {
+    grid-template-columns: 1fr; /* stack posts */
+  }
+
+  /* Single Post */
+  .post-container {
+    margin: 60px auto;
+  }
+
+  .single-post {
+    padding: 30px;
+  }
+
+  .post-title {
+    font-size: 28px;
+  }
+
+  .post-content {
+    font-size: 16px;
+  }
+
+  /* Edit Page */
+  .edit-container {
+    padding: 25px;
+  }
+
+  .edit-title {
+    font-size: 26px;
+  }
+
+  /* About & Contact */
+  .info-section {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* -------- Small Phones (480px and below) -------- */
+@media (max-width: 480px) {
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .post-card-preview {
+    padding: 20px;
+  }
+
+  .post-card {
+    padding: 18px;
+  }
+
+  .read-btn,
+  .edit-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+}

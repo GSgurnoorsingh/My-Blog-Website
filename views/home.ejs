@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet" />
+  <title>My Blog</title>
+</head>
+
+<body>
+
+  <div class="hero-wrapper">
+    <%- include("partials/header") %>
+      <section class="hero">
+        <h1>Welcome To MyBlog</h1>
+        <p>A Place to share your thoughts and stories.</p>
+        <a href="/compose" class="my_button">Create a New Post</a>
+      </section>
+  </div>
+
+  <div class="container">
+
+    <section class="recent-posts">
+      <h2 class="section-title">Recent Posts</h2>
+
+      <% if (posts.length===0) { %>
+        <p class="no-posts">No posts yet. Be the first to write one!</p>
+        <% } else { %>
+
+          <% posts.slice().reverse().slice(0,3).forEach(post=> { %>
+
+            <div class="post-card-preview">
+              <h3>
+                <a href="/posts/<%= post.id %>">
+                  <%= post.title %>
+                </a>
+              </h3>
+
+              <p>
+                <%= post.content.substring(0,120) %>...
+              </p>
+
+              <a href="/posts/<%= post.id %>" class="read-more">
+                Read More →
+              </a>
+            </div>
+
+            <% }) %>
+
+              <% } %>
+
+    </section>
+    <section class="info-section">
+      <div class="info-card" id="about">
+        <h2 class="info-title">About Me</h2>
+        <p class="info-text">
+          Hi, I am Gurnoor Singh a 2nd year Btech CSE student
+          and the creator of MyBlog . I love sharing my thoughts and stories
+          about tech,coding,productivity and personal growth.
+          Hope you liked my work.
+        </p>
+      </div>
+      <div class="info-card" id="contact">
+        <h2 class="info-title">Contact Me</h2>
+        <div class="contact-details">
+          <p>📧 Email:
+            <a href="mailto:gnoorsng@gmail.com">gnoorsng@gmail.com</a>
+          </p>
+          <p>📱 Contact No:
+            <a href="tel:+917065407374">+91 7065407374</a>
+          </p>
+          <p>💼 LinkedIn:
+            <a href="https://www.linkedin.com/in/gurnoor-singh-6186bb31b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank">
+            linkedin.com/in/GurnoorSingh</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <%- include("partials/footer") %>
+
+</body>
+
+</html>

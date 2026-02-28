@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title><%= post.title %></title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+
+  <%- include("partials/header") %>
+
+  <div class="post-container">
+    <article class="single-post">
+
+      <h1 class="post-title"><%= post.title %></h1>
+
+      <p class="post-content"><%= post.content %></p>
+
+      <a href="/posts/<%= post.id %>/edit" class="edit-btn">
+        Edit Post
+      </a>
+
+    </article>
+  </div>
+
+  <%- include("partials/footer") %>
+
+</body>
+</html>
